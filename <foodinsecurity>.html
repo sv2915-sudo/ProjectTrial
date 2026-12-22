@@ -19,26 +19,27 @@
 <h1>What does Food Insecurity Look Like in New York City?</h1>
 <p>Food insecurity is a reality that many Americans face, especially in urban environments. Food insecurity is “broadly defined as a lack of access to the kinds and amounts of food necessary for each member of a household to lead an active, healthy lifestyle” (Smith and Gregory, 2023). While the definition is fairly broad, it is reasonable to assume that food insecurity affects a large portion of the population. A wide range of options attempts to fill the gaps in our food system, ranging from government assistance programs like SNAP and Cash Public Assistance to free food pantries to urban agriculture. There are often gaps in government assistance—someone may not qualify for SNAP, but also may not have access to fresh, affordable, and healthy food.</p>
 <p>There are three interactive maps on this page. The first visualizes demographics of New York City to help better understand the landscape of food insecurity. The second is a map with points for all of the stores that sell food in New York City, though the quality of food varies. The third map contains all of the registered urban farms and gardens in the city, as reported by the Mayor’s Office of Urban Agriculture.</p>
-<p>The goal of this page is to help users better understand the groups of people that experience food insecurity, and whether government assistance is truly beneficial if the ability to access fresh, affordable produce is limited. Additionally, the page offers insight into where urban farms/ gardens are located, as they are often community-led interventions that arise from a need for access to fresh produce and/ or outdoor education.<p>
+<p>The goal of this page is to help users better understand the groups of people that experience food insecurity, and whether government assistance is truly beneficial if the ability to access fresh, affordable produce is limited. Additionally, the page offers insight into where urban farms/ gardens are located, as they are often community-led interventions that arise from a need for access to fresh produce and/ or outdoor education.</p>
+
+<p>Research Questions: Are urban farms/gardens located in neighborhoods with high rates of food insecurity?
+Are grocery stores in neighborhoods with high rates of food insecurity providing access to fresh, affordable food?</p>
 
     
-<p>Here's a new paragraph. I wanted to mention that you can embed a bunch of different things in your webpage. Images are a common one, and follow the syntax detailed <a href = "https://www.w3schools.com/html/html_images.asp" target = "_blank">here</a>. What you just saw now is a link using the "a" tag. As you go along, you might see "div" pop up. That's a catch-all for a webpage container, and matters if you want elements to position themselves dynamically or in specific fixed locations, or if you want your page to be more reactive. <a href = "https://www.w3schools.com/html/html_div.asp" target = "_blank">Here's</a> a great reference for that, and hey, while you're at it, poke around the rest of the w3schools site, because it's an excellent resource. </p>
-
 <h2>Understanding the Landscape of Food Insecurity</h2>
-<p> Here, remember that we took our 311 dataset, made a new table with agency, complaint type, and count, only keeping complaint types with greater than 2500 total entries, and then aggregated the data so that we could make a stacked bar chart showing complaint types and their counts across the dataset. Remember that you did this in Python and it created an html document for you. Because this html document has been uploaded to this repository, the html doc you're literally writing right now can call on it and embed it. Cool!
-</p>
+<p> The tool here uses American Community Survey (ACS) data from 2024 to visualize where people are food insecure at the census tract level in New York City. For the purpose of data visualization, food insecurity is defined as being on SNAP (Supplemental Nutrition Assistance Program) or Cash Public Assistance. Additionally, the tool provides demographics to help us understand whether food insecurity may affect certain groups more than others, and to see where poverty may be concentrated.</p>
+    
 <center> <!-- I'm doing a center thingy to center my viz -->
     <iframe src="GeoviewsDemographics.html" width="750px" height="680px" style="border:none;"></iframe>
 </center>
 
 <h2>Where is food sold?</h2>
-<p> Here, remember that we grabbed all noise complaints from the 311 dataset and mapped them by NTA. This was also something that we handled entirely in Python, and an html doc was also exported for it. It was interactive to begin with, and it stays interactive as we embed it here. </p>
+<p> This map utilizes OpenStreetMap data to visualize where supermarkets and bodegas/ convenience stores are located. Supermarkets sell produce, while bodegas/ convenience stores typically sell only packaged/ processed foods. While this is a broad generalization and does not depict speciality shops, delis, or produce stands, supermarkets and bodegas/convenience stores were used as they typically allow SNAP or Cash Public Assistance as payment. Hover over a point to get the shop’s name and classification!</p>
 <center>
     <iframe src="InteractiveFoodRetailMap (2).html" width="750px" height="680px" style="border:none;"></iframe>
 </center>
 
 <h2>Where are urban farms and gardens located?</h2>
-<p> Here, remember that we grabbed all noise complaints from the 311 dataset and mapped them by NTA. This was also something that we handled entirely in Python, and an html doc was also exported for it. It was interactive to begin with, and it stays interactive as we embed it here. </p>
+<p> This map uses data from the NYC Mayor's Office of Urban Agriculture (2024), visualizing all urban farms and gardens across the city. Some gardens/ farms produce food, while others do not. This map is a snapshot of urban farm and gardens; in reality, these spaces change seasonally, and are incredibly reliant on stewardship. Hover over a point to get the farm or garden’s address, neighborhood, and whether it produces food!</p>
 <center>
     <iframe src="FoliumFarmPractice" width="750px" height="680px" style="border:none;"></iframe>
 </center>
